@@ -5,7 +5,7 @@ In this tutorial, you will learn how to add custom fonts into your game and use 
 ## Generate binary font and texture files
 For the custom font to be recognized inside osu!framework, you will have to convert it into a binary font with texture files alongside it.
 
-To start, you'll need to download and install [BMFont by AngelCode][3] for converting the font, then run it and load [this configuration](https://github.com/ppy/osu-framework/blob/master/osu.Framework/Resources/Fonts/bmfont.bmfc) to convert the font properly with correct character range:
+To start, you'll need to download and install [BMFont by AngelCode][3] for converting the font, then run it and load [this configuration](https://github.com/ppy/osu-framework/blob/master/osu.Framework/Resources/Fonts/bmfont.bmfc) for selecting required character range:
 
 | ![Load the required configurations #1](https://i.imgur.com/qtndF0T.png) | ![Load the required configurations #2](https://i.imgur.com/dhUJnK7.png)
 |---|---|
@@ -32,14 +32,29 @@ Note: The font file name should be saved in the following pattern: `FontName(-Fo
 | ImAwesome | `null` | `true` | `ImAwesome-Italics` |
 
 ## Add the custom font to the resources
-To use the custom font inside your game, you'll need to add it to the `FontStore` by specifying the resource store of your binary fonts folder, here's an example of a resources folder added with-in the game project:
-```csharp
-// DLL resource store of this game project assembly, using "MyAwesomeGame" as it is with-in the game project.
-var dllResource = new DllResourceStore(typeof(MyAwesomeGame).Assembly);
+To use the custom font inside your game, you'll need to add it to the `FontStore` by specifying:
+ - The resource store of your resources folder that contains the binary fonts, read [Setting Up Compiled Resource Stores](https://github.com/ppy/osu-framework/wiki/Setting-Up-Compiled-Resource-Stores) for more information.
+ - The asset name of the binary font, You should specify the path of the binary font you've saved it in. (`Fonts/MyAwesomeFont` for this tutorial)
 
-// Resource store pointing to the "Resources" namespace inside the game project DLL, locating "MyAwesomeGameProject/Resources"
-var namespacedResourecStore = new NamespacedResourceStore<byte[]>(dllResource, @"Resources");
+Here's an example of adding a custom font inside resources store included within the game project (`MyAwesomeProject.Game/Resources/Fonts/MyAwesomeFont`)
+```csharp
+namespace MyAwesomeProject.Game
+{
+    public class MyAwesomeGame : osu.Framework.Game
+    {
+        [BackgroundDependencyLoader]
+        private void load()
+        {
+            // Add the DLL resource store of this game project into the global resources store.
+            Resources.AddStore(new DllResourceStore(@"MyAwesomeProject.dll"));
+
+            // Add the custom font to the font store.
+            AddFont(Resources, @"Resources/Fonts/MyAwesomeFont");
+        }
+    }
+}
 ```
+Read 
 
 [1]: #genearte-binary-font-and-texture-files
 [2]: #add-the-custom-font-to-the-resources
