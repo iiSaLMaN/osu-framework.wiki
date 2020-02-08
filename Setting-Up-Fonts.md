@@ -1,4 +1,4 @@
-# Adding custom fonts
+# Setting Up Fonts
 This tutorial assumes you have completed [setting up your first project][1] and [setting up compiled resource stores][2].
 In this tutorial, you will learn how to add custom fonts into your game and use it:
  - [Converting to binary font and texture files][3]
