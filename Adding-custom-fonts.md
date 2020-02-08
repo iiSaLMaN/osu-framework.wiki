@@ -13,7 +13,7 @@ To start off, you'll need to download and install [BMFont by AngelCode][4] for c
 
 ---
 
-Next, you have to set up the tool into using and converting your custom font properly by going into the font settings and selecting your custom font and check/uncheck `Bold` and `Italics`, and going into the export settings and selecting `Binary` as the font descriptor:
+Next, you have to set up the tool into using and converting your custom font properly by going into the font settings and selecting your custom font and check/uncheck `Bold` and `Italic`, and going into the export settings and selecting `Binary` as the font descriptor, without it, your game might hard crash at loading the font:
 | ![Set up tool settings #1](https://i.imgur.com/IcJNRGd.png) | ![Set up tool settings #2](https://i.imgur.com/XfD7Duq.png) |
 |---|---|
 | ![Set up tool settings #3](https://i.imgur.com/psnr8Nq.png) | ![Set up tool settings #4](https://i.imgur.com/Oz33p4Y.png) |
