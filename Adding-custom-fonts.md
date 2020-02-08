@@ -28,13 +28,13 @@ Note: The font file name should be saved in the following pattern:
 | Font name | `FontUsage.Weight` | `FontUsage.Italics` | Font file name |
 |-----------|:------------------:|:-------------------:|:--------------:|
 | MyAwesomeFont | `"Light"` | `false` | `MyAwesomeFont-Light` |
-| MyAwesomeFont | `"Bold"` | `true` | `MyAwesomeFont-BoldItalics` |
+| MyAwesomeFont | `"Bold"` | `true` | `MyAwesomeFont-BoldItalic` |
 | MyAwesomeFont | `null` | `false` | `MyAwesomeFont` |
-| MyAwesomeFont | `null` | `true` | `MyAwesomeFont-Italics` |
+| MyAwesomeFont | `null` | `true` | `MyAwesomeFont-Italic` |
 
 ## Add the custom font to the resources
 To use the custom font inside your game, you'll need to add it to the `FontStore` by specifying:
- - The resource store of your resources folder that contains the binary fonts, read [Setting Up Compiled Resource Stores](https://github.com/ppy/osu-framework/wiki/Setting-Up-Compiled-Resource-Stores) for more information.
+ - The resource store of your resources folder that contains the binary fonts, read [setting up compiled resource stores][6] for more information.
  - The asset name of the binary font, You should specify the path of the binary font you've saved it in. (`Fonts/MyAwesomeFont` for this tutorial)
 
 Here's an example of adding a custom font included within a `Resources` folder inside the game project: (`MyAwesomeProject.Game/Resources/Fonts/MyAwesomeFont`)
@@ -82,3 +82,4 @@ Here's an example of creating a sprite text using the custom font with `size: 40
 [3]: #using-specific-font-for-a-sprite-text
 [4]: https://www.angelcode.com/products/bmfont
 [5]: ../blob/master/osu.Framework/Resources/Fonts/bmfont.bmfc
+[6]: setting-up-compiled-resource-store
