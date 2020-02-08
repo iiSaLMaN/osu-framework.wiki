@@ -2,7 +2,7 @@
 This tutorial assumes you have completed [setting up your first project][1] and [setting up compiled resource stores][2].
 In this tutorial, you will learn how to add custom fonts into your game and use it:
  - [Converting to binary font and texture files][3]
- - [Adding the custom font to the resources][4]
+ - [Adding the custom font to the font store][4]
  - [Using specific font for sprite text][5]
 
 ## Converting to binary font and texture files
@@ -34,7 +34,7 @@ Note: The font file name should be saved in the following pattern:
 | MyAwesomeFont | `null` | `false` | `MyAwesomeFont` |
 | MyAwesomeFont | `null` | `true` | `MyAwesomeFont-Italic` |
 
-## Add the custom font to the resources
+## Add the custom font to the font store
 To use the custom font inside your game, you'll need to add it to the `FontStore` by specifying:
  - The resource store of your resources folder that contains the binary fonts.
  - The asset name of the binary font, You should specify the path of the binary font you've saved it in. (`Fonts/MyAwesomeFont` for this tutorial)
@@ -82,7 +82,7 @@ Here's an example of creating a sprite text using the custom font with `size: 40
 [1]: Setting-up-your-first-project
 [2]: Setting-Up-Compiled-Resource-Stores
 [3]: #converting-to-binary-font-and-texture-files
-[4]: #adding-the-custom-font-to-the-resources
+[4]: #adding-the-custom-font-to-the-font-store
 [5]: #using-specific-font-for-a-sprite-text
 [6]: https://www.angelcode.com/products/bmfont
 [7]: ../blob/master/osu.Framework/Resources/Fonts/bmfont.bmfc
