@@ -80,4 +80,4 @@ Here's an example of creating a sprite text using the custom font with `size: 40
 [1]: #converting-to-binary-font-and-texture-files
 [2]: #adding-the-custom-font-to-the-resources
 [3]: #using-specific-font-for-a-sprite-text
-[3]: https://www.angelcode.com/products/bmfont
+[4]: https://www.angelcode.com/products/bmfont
