@@ -82,4 +82,4 @@ Here's an example of creating a sprite text using the custom font with `size: 40
 [3]: #using-specific-font-for-a-sprite-text
 [4]: https://www.angelcode.com/products/bmfont
 [5]: ../blob/master/osu.Framework/Resources/Fonts/bmfont.bmfc
-[6]: setting-up-compiled-resource-store
+[6]: Setting-Up-Compiled-Resource-Stores
