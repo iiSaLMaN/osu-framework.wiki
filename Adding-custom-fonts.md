@@ -3,7 +3,7 @@ In this tutorial, you will learn how to add custom fonts into your game and use 
  2. [Add the custom font to the resources][2]
 
 ## Generate binary font and texture files
-For your custom font to be recognized inside osu!framework, you will have to convert it into a binary font with texture files alongside it.
+For the custom font to be recognized inside osu!framework, you will have to convert it into a binary font with texture files alongside it.
 
 To start, you'll need to download and install [BMFont by AngelCode][3] for converting the font, then run it and load [this configuration](https://github.com/ppy/osu-framework/blob/master/osu.Framework/Resources/Fonts/bmfont.bmfc) to convert the font properly with correct character range:
 
@@ -32,7 +32,14 @@ Note: The font file name should be saved in the following pattern: `FontName(-Fo
 | ImAwesome | `null` | `true` | `ImAwesome-Italics` |
 
 ## Add the custom font to the resources
+To use the custom font inside your game, you'll need to add it to the `FontStore` by specifying the resource store of your binary fonts folder, here's an example of a resources folder added with-in the game project:
+```csharp
+// DLL resource store of this game project assembly, using "MyAwesomeGame" as it is with-in the game project.
+var dllResource = new DllResourceStore(typeof(MyAwesomeGame).Assembly);
 
+// Resource store pointing to the "Resources" namespace inside the game project DLL, locating "MyAwesomeGameProject/Resources"
+var namespacedResourecStore = new NamespacedResourceStore<byte[]>(dllResource, @"Resources");
+```
 
 [1]: #genearte-binary-font-and-texture-files
 [2]: #add-the-custom-font-to-the-resources
