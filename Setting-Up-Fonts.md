@@ -8,7 +8,7 @@ In this tutorial, you will learn how to add custom fonts into your game and use 
 ## Converting to binary font and texture files
 For the custom font to be recognized inside osu!framework, you will have to convert it into a binary font with texture files alongside it.
 
-To start off, you'll need to download and install [BMFont by AngelCode][6] for converting the font, then run it and load [this configuration][6] for selecting required character range:
+To start off, you'll need to download and install [BMFont by AngelCode][6] for converting the font, then run it and load [this configuration][7] for selecting required character range:
 
 | ![Load the required configurations #1](https://i.imgur.com/bnl9Eqk.png) | ![Load the required configurations #2](https://i.imgur.com/dhUJnK7.png)
 |---|---|
@@ -79,11 +79,10 @@ Here's an example of creating a sprite text using the custom font with `size: 40
 | ![Code](https://i.imgur.com/1MV0AZC.png) | ![Preview](https://i.imgur.com/LnohnKj.png)
 |---|---|
 
-[1]: Setting-Up-Your-First-Project
+[1]: Setting-up-your-first-project
 [2]: Setting-Up-Compiled-Resource-Stores
 [3]: #converting-to-binary-font-and-texture-files
 [4]: #adding-the-custom-font-to-the-resources
 [5]: #using-specific-font-for-a-sprite-text
 [6]: https://www.angelcode.com/products/bmfont
 [7]: ../blob/master/osu.Framework/Resources/Fonts/bmfont.bmfc
-[8]: Setting-Up-Compiled-Resource-Stores
