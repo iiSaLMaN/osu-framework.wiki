@@ -24,7 +24,7 @@ And lastly, converting the font can be accomplished by clicking on `Save bitmap 
 | ![Save binary font #1](https://i.imgur.com/hznyByh.png) | ![Save binary font #2](https://i.imgur.com/FtsomGj.png) |
 |---|---|
 
-Note: The font file name should be saved in the following pattern: `FontName(-FontWeight)(Italics)`, where parentheses mean optional example:
+Note: The font file name should be saved in the following pattern:
 | Font name | `FontUsage.Weight` | `FontUsage.Italics` | Font file name |
 |-----------|:------------------:|:-------------------:|:--------------:|
 | MyAwesomeFont | `"Light"` | `false` | `MyAwesomeFont-Light` |
