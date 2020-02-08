@@ -1,12 +1,14 @@
-In this tutorial, you will learn how to add custom fonts into your game and use it. For doing that, you will have to accomplish these steps in order:
- 1. [Converting to binary font and texture files][1]
- 2. [Adding the custom font to the resources][2]
- 3. [Using specific font for sprite text][3]
+# Adding custom fonts
+This tutorial assumes you have completed [setting up your first project][1] and [setting up compiled resource stores][2].
+In this tutorial, you will learn how to add custom fonts into your game and use it:
+ - [Converting to binary font and texture files][3]
+ - [Adding the custom font to the resources][4]
+ - [Using specific font for sprite text][5]
 
 ## Converting to binary font and texture files
 For the custom font to be recognized inside osu!framework, you will have to convert it into a binary font with texture files alongside it.
 
-To start off, you'll need to download and install [BMFont by AngelCode][4] for converting the font, then run it and load [this configuration][5] for selecting required character range:
+To start off, you'll need to download and install [BMFont by AngelCode][6] for converting the font, then run it and load [this configuration][7] for selecting required character range:
 
 | ![Load the required configurations #1](https://i.imgur.com/bnl9Eqk.png) | ![Load the required configurations #2](https://i.imgur.com/dhUJnK7.png)
 |---|---|
@@ -34,7 +36,7 @@ Note: The font file name should be saved in the following pattern:
 
 ## Add the custom font to the resources
 To use the custom font inside your game, you'll need to add it to the `FontStore` by specifying:
- - The resource store of your resources folder that contains the binary fonts, read [setting up compiled resource stores][6] for more information.
+ - The resource store of your resources folder that contains the binary fonts.
  - The asset name of the binary font, You should specify the path of the binary font you've saved it in. (`Fonts/MyAwesomeFont` for this tutorial)
 
 Here's an example of adding a custom font included within a `Resources` folder inside the game project: (`MyAwesomeProject.Game/Resources/Fonts/MyAwesomeFont`)
@@ -58,7 +60,7 @@ namespace MyAwesomeProject.Game
 
 ---
 
-Now you're set, by default, first font to be added to your game will automatically be used for all `SpriteText`s in your game, but you may want to use a specific font.
+Now you're set, by default, the first font to be added to your game will automatically be used for all `SpriteText`s in your game, but you may want to use a specific font.
 ## Using specific font for a sprite text
 To use a specific font for a sprite text, all you have to do is construct a new `FontUsage` with:
 | Parameter | Description | Value in this tutorial |
