@@ -61,7 +61,7 @@ namespace MyAwesomeProject.Game
 
 ---
 
-Now you're set, by default, the first font to be added to your game will automatically be used for all `SpriteText`s in your game, but you may want to use a specific font.
+Now you're almost done, by default, the first font to be added to your game will automatically be used for all `SpriteText`s in your game, but you may want to use a specific font.
 ## Using specific font for a sprite text
 To use a specific font for a sprite text, all you have to do is construct a new `FontUsage` with:
 | Parameter | Description | Value in this tutorial |
