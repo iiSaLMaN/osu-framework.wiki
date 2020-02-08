@@ -34,7 +34,7 @@ Note: The font file name should be saved in the following pattern:
 | MyAwesomeFont | `null` | `false` | `MyAwesomeFont` |
 | MyAwesomeFont | `null` | `true` | `MyAwesomeFont-Italic` |
 
-## Add the custom font to the font store
+## Adding the custom font to the font store
 To use the custom font inside your game, you'll need to add it to the `FontStore` by specifying:
  - The resource store of your resources folder that contains the binary fonts.
  - The asset name of the binary font, You should specify the path of the binary font you've saved it in. (`Fonts/MyAwesomeFont` for this tutorial)
