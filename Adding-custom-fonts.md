@@ -71,7 +71,7 @@ Check the font file name table above for more information.
 
 There are also other `FontUsage` properties you can modify for rendering the font differently (e.g. `size` and `fixedWidth`)
 
-This opens up for a lot of ways to implement the usage of your custom font, either by adding static properties for constructing the `FontUsage` or adding a static function with enum parameters that you can pick your font and properties from, all based on your preference.
+This opens up for a lot of ways to implement the usage of your custom font, either by adding static properties for constructing the `FontUsage` or adding a static function with enum parameters that you can pick your font and its properties from, all based on your preference.
 
 Here's an example of creating a sprite text using the custom font with `size: 40f`:
 | ![Code](https://i.imgur.com/1MV0AZC.png) | ![Preview](https://i.imgur.com/LnohnKj.png)
